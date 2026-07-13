@@ -1,2 +1,2 @@
-# meu-repositorio-de-autenticacoes-aula
-Repositorio de teste de autenticações
+# Meu repositório de Autenticações-Dio
+Repositorio de teste de autenticações.
